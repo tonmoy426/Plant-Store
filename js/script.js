@@ -13,7 +13,7 @@ function updateDateTime() {
     const dateTimeStr = now.toLocaleDateString('en-US', options);
     const element = document.getElementById('dateTime');
     if (element) {
-        element.innerHTML = '🕐 ' + dateTimeStr;
+        element.innerHTML = dateTimeStr;
     }
 }
 
